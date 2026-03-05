@@ -1,0 +1,78 @@
+export const experiences = [
+  {
+    role: "Software Engineer II",
+    company: "Docsumo",
+    type: "Full-time",
+    period: "Apr 2025 – Present",
+    location: "Kathmandu, Nepal · Hybrid",
+    highlights: [
+      "Leading core backend architecture and system design for production services",
+      "Integrating LLMs into product features for intelligent document processing",
+      "Driving product-forward engineering — shipping features that directly solve client needs",
+    ],
+    tags: ["Python", "FastAPI", "LLMs", "AWS", "Docker"],
+  },
+  {
+    role: "Software Engineer",
+    company: "Docsumo",
+    type: "Full-time",
+    period: "Aug 2023 – Apr 2025",
+    location: "Kathmandu, Nepal · Hybrid",
+    highlights: [
+      "Built and maintained bank statement extraction API for US and global markets",
+      "Integrated Stripe payment infrastructure powering SaaS billing and subscriptions",
+      "Designed and developed categorization API for document classification",
+      "Led interns and mentored junior developers on backend best practices",
+    ],
+    tags: ["Python", "Flask", "Celery", "Stripe", "PostgreSQL", "Docker", "AWS"],
+  },
+  {
+    role: "Software Intern",
+    company: "LIS Nepal Pvt. Ltd. — A Yomari Company",
+    type: "Internship",
+    period: "Apr 2023 – Jul 2023",
+    location: "Lalitpur, Nepal · Hybrid",
+    highlights: [
+      "Built end-to-end ETL pipeline for a medical warehouse startup",
+      "Worked with Azure Data Factory, Snowflake, and data warehousing patterns",
+      "Gained exposure to the full data engineering lifecycle",
+    ],
+    tags: ["Python", "Pandas", "Azure SQL", "Snowflake", "Docker"],
+  },
+  {
+    role: "Research Volunteer",
+    company: "KU Alien Lab",
+    type: "Research",
+    period: "Nov 2021 – Oct 2022",
+    location: "Kathmandu University",
+    highlights: [
+      "Researched ML algorithms for online education and examination platform",
+      "Contributed to image classification research with CNN architectures",
+      "Built APIs for data processing and model serving",
+    ],
+    tags: ["Python", "TensorFlow", "OpenCV", "Django"],
+  },
+  {
+    role: "Executive Board Member",
+    company: "Kathmandu University Computer Club (KUCC)",
+    type: "Volunteer",
+    period: "Sep 2020 – Sep 2021",
+    location: "Nepal",
+    highlights: [
+      "Organized technical workshops and events for the university community",
+    ],
+    tags: ["Leadership", "Teamwork"],
+  },
+  {
+    role: "Event Manager",
+    company: "AIESEC in KU",
+    type: "Volunteer",
+    period: "Dec 2019 – Sep 2020",
+    location: "Dhulikhel, Nepal",
+    highlights: [
+      "Led event teams for organizational growth and brand campaigns",
+      "Managed event budgets and contributed to finance operations",
+    ],
+    tags: ["Event Management", "Leadership", "Marketing"],
+  },
+];
