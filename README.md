@@ -5,7 +5,7 @@ Product-Minded Backend Engineer — [Live site](https://aronshrestha.github.io/p
 ## Run locally
 
 ```bash
-nvm use 20
+nvm use
 npm install
 npm run dev
 ```
