@@ -4,5 +4,11 @@
   "workers_dev": true,
   "assets": {
     "directory": "./dist"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "aronshrestha.com.np/*",
+      "zone_name": "aronshrestha.com.np"
+    }
+  ]
 }
